@@ -3,6 +3,16 @@ Changelog
 
 All notable changes to this project will be documented in this file.
 
+## [4.2.3.0] - 2026-12-02
+
+### Updates
+* Update rubicure gem to 4.2.3 (#985)
+
+### Others
+* Remove Active Record and sqlite3, which the app does not use (#944)
+* Make the binstubs runnable on Linux (#920)
+* Ignore credentials, key files and Compose override files made on each host, and describe how to set `secret_key_base` with credentials (#908,#932)
+
 ## [4.2.2.0] - 2026-11-17
 
 ### Security fixes :lock:
