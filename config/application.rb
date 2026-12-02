@@ -39,6 +39,6 @@ module RubicureGraphql
     # Don't generate system test files.
     config.generators.system_tests = nil
 
-    config.x.version = "4.2.2.0"
+    config.x.version = "4.2.3.0"
   end
 end
